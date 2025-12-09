@@ -4,5 +4,12 @@
 import PackageDescription
 
 let package = Package(
-    name: "ticketrecipelib"
+    name: "ticketrecipelib",
+    
+    platforms: [.iOS(.v17)],
+    products: [
+        .library(name: "TicketRecipe", targets: ["TicketRecipe"])
+    ],
+    dependencies: [],
+    targets: [.target(name: "TicketRecipe", dependencies: [])]
 )
